@@ -176,7 +176,7 @@ I am an independent AI researcher and developer dedicated to exploring the conve
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">🛰️ MuJoCo Space Manipulator</h3>
       <p align="center">
         <strong>6-DoF Free-Floating &amp; Free-Flying Orbital Robotic Manipulator Simulation</strong>
@@ -191,6 +191,23 @@ I am an independent AI researcher and developer dedicated to exploring the conve
       </p>
       <p align="center">
         <a href="https://github.com/johnknevescarrijo/mujoco-space-manipulator"><strong>View Repository ➔</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📷 esp32s3-ros2-cam</h3>
+      <p align="center">
+        <strong>ESP32-S3 CAM to ROS 2 Jazzy Vision Pipeline</strong>
+      </p>
+      <p align="center">
+        End-to-end robotics vision pipeline connecting an <strong>ESP32-S3-WROOM CAM</strong> (custom <strong>ESP-IDF</strong> HTTP MJPEG firmware with Octal PSRAM and Core 1 pinning) to <strong>Dockerized ROS 2 Jazzy</strong> via a resilient Python MJPEG bridge (<code>esp32s3_cam_bridge</code>) and a runtime-switchable <strong>OpenCV</strong> vision node (<code>esp32s3_vision</code>) for motion and edge detection.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/ESP--IDF-Firmware-E7352C?logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?logo=ros&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-Docker-5C3EE8?logo=opencv&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/johnknevescarrijo/esp32s3-ros2-cam"><strong>View Repository ➔</strong></a>
       </p>
     </td>
   </tr>
